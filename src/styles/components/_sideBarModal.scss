@@ -1,0 +1,74 @@
+.sidebar-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(134, 133, 133, 0.678); /* 🔥 mejor que negro */
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: flex-start; /* 🔥 importante */
+  justify-content: center;
+  padding-top: 60px; /* 🔥 baja el modal */
+  border: #1d9bf0;
+  z-index: 9999;
+
+  &-content {
+    background: black;
+    width: 600px; /* 🔥 más ancho */
+    max-width: 90%;
+    border-radius: 16px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    &-header {
+      display: flex;
+      margin-bottom: 30px;
+      button {
+        background: none;
+        border: none;
+        color: white;
+        font-size: 20px;
+        cursor: pointer;
+      }
+    }
+    &-body {
+      display: flex;
+      gap: 12px;
+      &-avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 999px;
+      }
+      textarea {
+        flex: 1;
+        border: none;
+        outline: none;
+        resize: none;
+        background: transparent;
+        color: white;
+        font-size: 18px;
+        min-height: 80px;
+      }
+    }
+
+    &-footer {
+      display: flex;
+      justify-content: flex-end;
+      &-post {
+        background-color: #1d9bf0;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 999px;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        &:hover {
+          opacity: 0.9;
+        }
+      }
+    }
+  }
+}

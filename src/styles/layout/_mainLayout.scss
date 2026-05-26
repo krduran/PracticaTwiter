@@ -1,0 +1,82 @@
+.main-layout {
+  display: grid;
+  grid-template-columns: 250px 1fr 300px;
+  min-height: 100vh;
+  gap: 20px;
+  padding: 0 40px;
+  color: #fff;
+
+  &__content {
+    border-left: 1px solid #2f3336;
+    border-right: 1px solid #2f3336;
+    padding: 20px;
+  }
+
+  &-tabs {
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 1px solid #2f3336;
+
+    &:hover {
+      background-color: #2023278c;
+      cursor: pointer;
+    }
+
+    span {
+      padding: 16px;
+      cursor: pointer;
+      color: #71767b;
+    }
+
+    &-active{
+    color: white
+    border-bottom 2px solid #1d9bf0;
+  }
+
+  }
+
+ &-post-box {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px solid #2f3336;
+
+    textarea {
+      width: 100%;
+      resize: none;
+      border: none;
+      outline: none;
+      background: transparent;
+      color: white;
+      font-size: 16px;
+    }
+
+    &-post {
+      align-self: flex-end;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: none;
+      background-color: #1d9bf0;
+      color: white;
+      cursor: pointer;
+    }
+  }
+
+  &-feed {
+    margin-top: 10px;
+    border: 1px solid #2f3336;
+    border-radius: 10px;
+    background-color: #0f1419;
+
+    .tw-followCard {
+      border-radius: 10px;
+      overflow: hidden;
+
+      &:hover {
+        background-color: #2023278c;
+      }
+    }
+  }
+
+}
